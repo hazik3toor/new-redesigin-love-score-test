@@ -192,7 +192,7 @@ Four **areas** shape your **score**: money, space, habits and conflict. Each are
 
 Answer **honestly**, because private **answers** stay in your **browser** and nobody else sees them. The test takes about two **minutes**, needs no sign-up, and works best when both partners compare results afterward with calm curiosity.
 
-For a wider fit check, our [couple compatibility test](/couple-compatibility-test) compares values, affection, money and conflict across the relationship. This **readiness** score is narrower: it asks whether one shared home would support daily life right now.
+For a wider fit check, our [couple compatibility test](/couple-compatibility-test) compares values, affection, money and conflict across the relationship. This **readiness** score is narrower: it asks whether one shared home would support daily life right now, while our [is this the one test](/is-this-the-one-test) looks at the wider long-term fit.
 
 Treat this **score** as entertainment and reflection, not professional advice or a verdict. **Questions** can organize concerns, but leases, finances and safety deserve direct conversation, trusted support and careful thought before anyone signs anything together.
 

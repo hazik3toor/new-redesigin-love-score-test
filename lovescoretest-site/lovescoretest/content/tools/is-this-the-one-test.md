@@ -190,7 +190,7 @@ Your **answers** stay in your **browser**, and nobody else sees them. The test t
 
 The final **percentage** sorts your answers into three bands: not clear yet, promising signs, or strong signs. Read it as a **snapshot**, not a verdict. One number cannot fully measure history, context or private tenderness.
 
-For a wider two-person fit check afterward, our [couple compatibility test](/couple-compatibility-test) compares values, affection, money, habits and conflict styles. This **result** is narrower. It asks whether everyday **reflection** points toward a durable, respectful long-term match.
+For a wider two-person fit check afterward, our [couple compatibility test](/couple-compatibility-test) compares values, affection, money, habits and conflict styles. This **result** is narrower. It asks whether everyday **reflection** points toward a durable, respectful long-term match, the same ground our [moving in test](/moving-in-test) checks before two lives share one address.
 
 ## **Reading Your Result With Care**
 

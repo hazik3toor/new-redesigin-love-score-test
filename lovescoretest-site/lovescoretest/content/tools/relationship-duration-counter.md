@@ -158,7 +158,7 @@ A **relationship duration counter** turns one chosen **start date** into a clear
 
 The **result** answers a simple question: how long has this **relationship** lasted so far? It can count to **today**, a birthday, a wedding date or the final day of a **past relationship** you remember clearly.
 
-Unlike a [love calculator by date of birth](/), this counter does not score **compatibility** or guess feelings. It only measures **calendar time** between two dates, so the **number** stays factual even when memories feel fuzzy.
+Unlike a [love calculator by date of birth](/), this counter does not score **compatibility** or guess feelings. It only measures **calendar time** between two dates, so the **number** stays factual even when memories feel fuzzy; for the fit behind the time, try our [is this the one test](/is-this-the-one-test).
 
 Couples often use the **total** for captions, cards, gifts and small celebrations. A plain **day count** can feel surprisingly personal because it names ordinary mornings, hard weeks and happy moments inside one shared **timeline** together.
 

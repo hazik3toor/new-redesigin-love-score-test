@@ -41,7 +41,7 @@ Would you rather hear the **reason** first or guess it playfully? Would you rath
 
 Would you rather **pass** on one tricky prompt or answer with a joke? Would you rather play during dinner or during a walk? Skip **pressure**, keep **laugh** moments close, and let **answer** styles differ freely.
 
-Would you rather start with silly picks or gentle ones? Would you rather end with dreams or memories? Our [couples quiz](/couples-quiz) hub keeps this **game** light, welcoming, and easy to replay anytime at home together.
+Would you rather start with silly picks or gentle ones? Would you rather end with dreams or memories? Pair it with [rapid fire questions for couples](/rapid-fire-questions-for-couples) for a faster round; our [couples quiz](/couples-quiz) hub keeps this **game** light, welcoming, and easy to replay anytime at home together.
 
 ## **Sweet Questions to Start the Game**
 

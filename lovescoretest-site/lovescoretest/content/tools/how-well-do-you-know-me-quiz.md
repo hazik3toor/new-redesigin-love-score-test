@@ -121,7 +121,7 @@ draft: false
 focus_keyword: "how well do you know me quiz"
 ---
 
-This **how well do you know me quiz** is a two-player game for couples who enjoy small surprises. Partner A answers eight short prompts in secret, Partner B guesses the same eight, and your result shows the matches plus talk prompts. Find more games on our [couples quiz](/couples-quiz) page.
+This **how well do you know me quiz** is a two-player game for couples who enjoy small surprises. Partner A answers eight short prompts in secret, Partner B guesses the same eight, and your result shows the matches plus talk prompts. Find more games like [would you rather questions for couples](/would-you-rather-questions-for-couples) on our [couples quiz](/couples-quiz) page.
 
 ![how well do you know me quiz](/images/how-well-do-you-know-me-quiz.webp "how well do you know me quiz")
 

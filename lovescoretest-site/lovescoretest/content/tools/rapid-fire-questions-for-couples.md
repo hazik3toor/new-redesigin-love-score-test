@@ -27,7 +27,7 @@ draft: false
 focus_keyword: "rapid fire questions for couples"
 ---
 
-These **rapid fire questions for couples** turn five spare minutes into a playful contest of memory, taste and timing. Read each prompt aloud, answer in a word or two, and swap roles every round. It is light entertainment for date night, long drives or texting, and it sits happily beside our other [couples quizzes](/couples-quiz).
+These **rapid fire questions for couples** turn five spare minutes into a playful contest of memory, taste and timing. Read each prompt aloud, answer in a word or two, and swap roles every round. It is light entertainment for date night, long drives or texting, and it pairs well with [would you rather questions for couples](/would-you-rather-questions-for-couples) and our other [couples quizzes](/couples-quiz).
 
 ![rapid fire questions for couples](/images/rapid-fire-questions-for-couples.webp "rapid fire questions for couples")
 
