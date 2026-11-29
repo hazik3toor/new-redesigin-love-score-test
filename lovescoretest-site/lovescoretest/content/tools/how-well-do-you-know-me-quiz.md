@@ -133,7 +133,7 @@ Good **guesses** come from paying **attention** during ordinary moments: orders,
 
 A **score** only counts matches between two sets of **answers**. It cannot measure kindness, loyalty or effort. Treat the number as a playful snapshot of what has been noticed, shared and remembered quite recently together.
 
-I once guessed my partner's drink order wrong after two years together. The miss sparked a funny story about a changed habit. That **conversation** taught me more than a perfect score ever could have offered.
+Partners can still guess a drink order wrong after two years together. The miss sparked a funny story about a changed habit. That **conversation** can teach more than a perfect score ever could have offered.
 
 Couples change over time, so yesterday's **answers** expire. New jobs, tastes and stresses rewrite small preferences. Replaying now and then keeps your **memory** fresh and gives both partners permission to gently update each other often.
 
@@ -155,7 +155,7 @@ Everyday **favorites** make the friendliest opening questions. Drinks, snacks, f
 
 Daily **habits** reveal how someone actually lives. Morning style, stress fixes and free Sundays show rhythm better than grand statements. Noticing these patterns helps partners plan kinder surprises and avoid careless everyday friction at home.
 
-I learned my partner's stress fix was a walk, not advice. That tiny discovery changed our evenings. Knowing a **habit** is useful only when it shapes how you respond on especially hard days together together.
+A partner's stress fix may be a quiet walk, not advice. That tiny discovery can change evenings. Knowing a **habit** is useful only when it shapes how you respond on especially hard days together together.
 
 Preferences also carry **stories**. A favorite film may recall a first date, and a comfort drink may echo childhood mornings. Ask why after guessing, because reasons turn trivia into **connection** for both partners involved here.
 
@@ -169,7 +169,7 @@ A missed memory rarely means carelessness. Attention lands on different details:
 
 Couples who retell favorite **moments** keep them alive. Small retellings at dinner or in the car refresh details gently. Then quiz answers feel easier, because shared history gets rehearsed through ordinary affectionate conversation together often.
 
-I still mix up where we ate on our second date. My partner remembers the menu, I remember the rain. Our mismatched **memories** became a running joke, and the joke itself feels like closeness now.
+Partners still mix up where they ate on early dates together. One remembers the menu, the other remembers the rain. Our mismatched **memories** became a running joke, and the joke itself feels like closeness now.
 
 Use misses as doors, not scores. Ask what your partner noticed, what felt important, and what still glows. Those **stories** teach you how your partner experiences the same life you both thought you shared together.
 
@@ -183,7 +183,7 @@ Researchers at the Gottman Institute describe detailed knowledge of a partner's 
 
 Long research also links warm relationships with health and happiness, as Harvard's study summary explains in [relationships make us happy](https://news.harvard.edu/gazette/story/2023/02/work-out-daily-ok-but-how-socially-fit-are-you/). Small questions help couples practice **attention** before emotional distance quietly grows between partners over months.
 
-I value being asked, not assumed. When my partner checks a **dream** instead of guessing from habit, I feel seen. That simple **curiosity** often matters more than landing the correct answer first try every time.
+Being asked matters, not assumed. When a partner checks a **dream** instead of guessing from habit, people truly feel seen. That simple **curiosity** often matters more than landing the correct answer first try every time.
 
 ## **How to Read Your Score**
 

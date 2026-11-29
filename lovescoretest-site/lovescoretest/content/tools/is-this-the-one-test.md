@@ -142,7 +142,7 @@ The phrase **the one** suggests one **soulmate** was made only for you. Movies l
 
 Early **honeymoon** feelings can feel like proof at first. Excitement, attraction and constant texting create a warm fog. Later, **clarity** comes from watching how someone behaves when tired, disappointed, busy or told an honest no.
 
-I once called intensity a sign of **forever**, then learned calm can be stronger evidence. A **long-term** fit is less about fireworks and more about choosing each other kindly, repeatedly, with wide open, honest eyes.
+Intensity can look like a sign of **forever**, yet calm often gives stronger daily evidence. A **long-term** fit is less about fireworks and more about choosing each other kindly, repeatedly, with wide open, honest eyes.
 
 ## **Signs The Fit Looks Strong**
 
@@ -178,7 +178,7 @@ A strong fit includes a **future** both can picture without forcing the script. 
 
 **Commitment** shows in planning language. We, next year, our place, your parents. **Plans** spoken naturally suggest someone truly imagines you inside tomorrow. Vague answers forever, though, can signal fear, avoidance or simply very different timing.
 
-Shared **dreams** grow best beside practical **lifestyle** fit. Sleep habits, spending, weekends and friendships quietly shape daily happiness. I learned that loving someone deeply still leaves friction when ordinary routines pull in opposite daily directions.
+Shared **dreams** grow best beside practical **lifestyle** fit. Sleep habits, spending, weekends and friendships quietly shape daily happiness. Loving someone deeply can still leave friction when ordinary routines pull in opposite daily directions over time.
 
 ## **How This Test Works**
 

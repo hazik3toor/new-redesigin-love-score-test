@@ -182,7 +182,7 @@ Set **guests** rules before the first surprise visit. Decide notice, overnight s
 
 Talk about **noise** and **sleep** with unusual honesty. Music, calls, alarms, snoring, late work and morning routines can collide quietly. Small fixes like headphones, lamps or staggered showers often prevent repeated morning conflict at home.
 
-I once watched friends argue about shoes by the door for weeks. The shoes were never really the problem; unspoken **boundaries** were. Naming **space**, **chores** and **guests** rules early would have saved them needless tension.
+Friends can argue about shoes left by the door for many weeks. The shoes were never really the problem; unspoken **boundaries** were. Naming **space**, **chores** and **guests** rules early would have saved them needless tension.
 
 ## **How This Moving In Test Works**
 

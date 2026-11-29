@@ -33,7 +33,7 @@ These **would you rather questions for couples** turn small choices into playful
 
 ## **How to Play Would You Rather**
 
-Would you rather share sunrise coffee or midnight cocoa? Would you rather trade playlists for a week or swap favorite snacks? I once learned more from **curiosity** than from **debate** during one playful **conversation** together.
+Would you rather share sunrise coffee or midnight cocoa? Would you rather trade playlists for a week or swap favorite snacks? **Curiosity** often teaches more than **debate** during one playful **conversation** together at home tonight.
 
 Take **turns** asking, then answer before explaining your **choice**. Would you rather choose the movie or pick the dessert? Would you rather plan Saturday slowly or leave it deliciously unplanned for both of you tonight?
 

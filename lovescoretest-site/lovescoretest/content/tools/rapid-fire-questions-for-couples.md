@@ -37,7 +37,7 @@ Set a **timer** for sixty seconds, pick one **player**, and read prompts aloud w
 
 Swap **roles** after rounds so both partners feel the **pressure**. Ask quickly: Favorite snack tonight? Dream trip city? Worst chore ever? Best compliment received? One-word answers work best, and explanations wait until the **round** ends.
 
-I learned this game works best on a couch, not during dinner. We ask: Morning coffee order? Last movie watched? Song stuck today? Weekend plan favorite? The **pace** turns small details into **laughter** within minutes.
+This game works best on a couch, not during busy dinners together. We ask: Morning coffee order? Last movie watched? Song stuck today? Weekend plan favorite? The **pace** turns small details into **laughter** within minutes.
 
 Keep **score** only if it stays playful. Count matches instead: Same favorite season? Same dream pet? Same ideal Sunday? Same comfort food? Matching answers feel sweet, while mismatches usually spark the best **stories** afterward tonight.
 
@@ -61,7 +61,7 @@ Partner prompts check how well you know each other's **world**. Answer about the
 
 Notice daily **habits** with playful speed: Their morning drink? Their phone wallpaper? Their shower song? Their bedtime routine? These tiny facts sound simple, yet they reveal how closely you **watch** and remember each other daily.
 
-Ask about **tastes** that shape their days: Favorite film genre? Favorite book type? Favorite weekend plan? Favorite childhood snack? I once guessed wrong twice, and the corrections taught me more than **winning** ever would have.
+Ask about **tastes** that shape their days: Favorite film genre? Favorite book type? Favorite weekend plan? Favorite childhood snack? Wrong guesses happen often, and the corrections teach more than **winning** ever would have for couples.
 
 Explore their **dreams** in one-word answers: Dream home city? Dream skill learned? Dream trip partner? Dream career change? Fast answers expose hopes people rarely say aloud, so listen kindly and gently **remember** what surfaces always.
 
@@ -75,7 +75,7 @@ Food choices spark easy **debates**: Pizza or burgers? Sweet or salty? Breakfast
 
 Travel picks show your shared **style**: Road trip or flight? City or countryside? Planned or spontaneous? Window or aisle? Matching answers suggest easy holidays, while opposite picks simply mean **compromise** deserves an early conversation always.
 
-Daily-life picks reveal **rhythms**: Early bird or night owl? Text or call? Shower morning or night? Tidy or relaxed? I answer night owl instantly, and my partner still teases me about **mornings** every single weekend.
+Daily-life picks reveal **rhythms**: Early bird or night owl? Text or call? Shower morning or night? Tidy or relaxed? Night owl answers come instantly, and partners still tease about **mornings** every single weekend at home.
 
 Romantic picks keep things **sweet**: Hand holding or arm hug? Love notes or flowers? Slow dance or stargazing? Picnic or candlelight? Quick choices sound light, yet they quietly teach partners how **affection** lands best always.
 
