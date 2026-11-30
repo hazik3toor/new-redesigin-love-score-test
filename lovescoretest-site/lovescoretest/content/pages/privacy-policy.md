@@ -3,41 +3,48 @@ title: "Privacy Policy - LoveScoreTest.com"
 h1: "Privacy Policy"
 description: "Privacy Policy for LoveScoreTest.com covering cookies, advertising, and how the compatibility calculators handle your inputs."
 ---
-Last updated: September 15, 2026
+Last updated: November 30, 2026
 
 ## Overview
 
-LoveScoreTest.com ("we," "our," "this site") provides free entertainment compatibility calculators: Love Score, Friendship Score, and Zodiac Compatibility. This policy explains what happens to information when you use the site.
+LoveScoreTest.com ("we," "our," "this site") provides free entertainment love calculators, compatibility tests, quizzes and related tools. This policy explains what information is processed when you use the site, including calculator inputs, analytics and advertising.
 
-## Information you enter into the calculators
+## Information you enter into tools
 
-The names or zodiac signs you type or select into any calculator are processed entirely in your browser using JavaScript. They are never transmitted to, received by, or stored on any server we operate. Closing or refreshing the page clears them completely.
+Names, birth dates, zodiac signs and quiz answers you enter into our tools are processed in your browser to show your result. We do not ask you to create an account, and we do not save those tool inputs as a LoveScoreTest profile. Closing or refreshing the page clears the form.
 
-## Cookies
+## Local storage
 
-This site uses a cookie-consent banner and a small amount of local browser storage to remember your cookie preference (accepted or declined). Beyond that preference, we do not set our own tracking cookies. Third-party advertising partners (see below) may set their own cookies or use similar technologies subject to their own policies.
-
-## Advertising
-
-LoveScoreTest.com displays advertising served by third-party ad networks, including Adsterra. These networks may use cookies, device identifiers, or similar technologies to serve ads and measure performance. We do not control, and are not responsible for, the specific data practices of third-party ad networks. You can review Adsterra's own privacy practices on their website, and you can typically manage ad personalization through your browser or device settings.
+The site may use small amounts of browser local storage to remember display choices such as light or dark mode and language preference. This storage stays in your browser and can be cleared through your browser settings.
 
 ## Analytics
 
-If analytics tools are added to this site in the future, this policy will be updated to describe what's collected and why, before any such tool goes live.
+We use Google Analytics to understand general site usage, such as which pages are visited and how visitors move through the site. Google Analytics may collect device, browser and usage information and may use cookies or similar technologies. This helps us maintain the site and improve page quality. You can limit analytics cookies through your browser settings or Google's available controls.
+
+## Advertising and cookies
+
+LoveScoreTest.com may display advertising served by Google AdSense and other third-party advertising partners. Third-party vendors, including Google, may use cookies or similar technologies to serve ads based on visits to this site and other websites, measure ad performance and limit repeated ads.
+
+You can manage personalized advertising through Google Ads Settings and through your browser's cookie controls. Blocking cookies may affect how ads and some site features work, but the calculators and quizzes remain free to use.
+
+## Third-party links
+
+Some pages link to external websites for reference. We do not control those websites and are not responsible for their content, privacy practices or advertising.
 
 ## Children's privacy
 
-This site is not directed at children and does not knowingly collect personal information from anyone. Because the calculators require no sign-up, login, or personal data entry beyond a name or sign choice that is never transmitted, no personal information is collected from any user regardless of age.
+This site is intended for general audiences and does not knowingly collect personal information from children. Because the tools do not require sign-up, we do not ask users to submit personal profiles.
 
 ## Your choices
 
-- You can decline non-essential cookies using the cookie banner shown on the site.
-- You can clear your browser's local storage at any time to reset your cookie preference.
-- You can use browser extensions or settings to block third-party ad content if you prefer.
+- You can clear cookies and local storage in your browser at any time.
+- You can block third-party cookies or use private browsing mode.
+- You can manage Google ad personalization through Google Ads Settings.
+- You can contact us through the [Contact page](/contact) with privacy questions.
 
 ## Changes to this policy
 
-We may update this Privacy Policy from time to time. The "Last updated" date above will reflect the most recent revision.
+We may update this Privacy Policy when site features, analytics or advertising change. The "Last updated" date above will reflect the most recent revision.
 
 ## Contact
 

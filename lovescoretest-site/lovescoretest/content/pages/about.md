@@ -6,20 +6,24 @@ description: LoveScoreTest.com makes free, fun compatibility calculators - Love
 ---
 ## What LoveScoreTest.com is
 
-LoveScoreTest.com is a small collection of free, name- and sign-based compatibility calculators: the Love Score, the Friendship Score, and the Zodiac Compatibility test. Each one takes what you enter, runs it through a lighthearted algorithm right in your browser, and gives you a percentage and a playful message to share with friends.
+LoveScoreTest.com is a free entertainment website with love calculators, compatibility tests, couple quizzes and relationship reflection tools. The tools are designed to be quick, private and easy to use on a phone or computer. Results are meant to start a conversation, not to grade a real relationship.
 
-## What it isn't
+## What the site is not
 
-None of the calculators on this site are scientific, psychological, or astrological assessments. They don't measure real relationships, real friendships, or real astrology — they're a fun way to spark conversation, not a tool for making decisions about your relationships. Every tool page says this plainly in its own FAQ section too.
+The calculators and tests on this site are not scientific, psychological, medical or astrological assessments. Zodiac, numerology and compatibility scores are symbolic or question-based entertainment. They cannot predict whether a relationship will succeed, and they should not be used to make major life decisions.
 
 ## How the tools work
 
-Each calculator uses a deterministic, character- or selection-based formula that runs entirely client-side in JavaScript. Nothing you type or select is ever sent to a server, logged, or stored — refresh the page and it's gone, unless you choose to share your result yourself using the share buttons.
+Calculator tools run in your browser using simple deterministic rules based on the values you enter, such as birth dates, names or zodiac signs. Quiz and test tools score the answers you choose on the page. Tool inputs are used to show your result and are not saved as a LoveScoreTest profile.
 
-## How the site is funded
+## Content approach
 
-LoveScoreTest.com is free to use and supported by third-party advertising shown on each page. Ads don't affect your calculator results in any way.
+Pages are written to explain what each tool does, how the result should be read, and where the limits are. We avoid presenting entertainment interpretations as proven facts. If a page mentions astrology or numerology, it treats those ideas as traditional or symbolic frameworks, not scientific evidence.
 
-## Questions?
+## Advertising and funding
 
-If you'd like to get in touch, visit the [Contact page](/contact). For details on cookies and advertising, see our [Privacy Policy](/privacy-policy).
+LoveScoreTest.com is free to use and may show third-party advertising, including Google AdSense. Ads help keep the tools free and do not change calculator or quiz results. Details about cookies, analytics and advertising are explained in the [Privacy Policy](/privacy-policy).
+
+## Questions or corrections
+
+If you find an error, a broken link or a tool problem, please use the [Contact page](/contact). For the site's entertainment limits, see the [Disclaimer](/disclaimer).
