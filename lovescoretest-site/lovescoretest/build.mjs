@@ -410,12 +410,13 @@ ${body.includes("car-track") ? carJs : ""}</body></html>`;
 }
 const breadcrumbLd = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([name, p], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE + p })) });
 const pageHead = ({ h1, lead, icon, crumbs, extra = "" }) => `<section class="phead"><div class="container">${crumbs ? `<p class="crumbs">${crumbs}</p>` : ""}${icon ? `<div class="ic" aria-hidden="true">${icon}</div>` : ""}<h1>${esc(h1)}</h1>${lead ? `<p>${esc(lead)}</p>` : ""}${extra}</div></section>`;
-const carousel = (items) => `<div class="car"><button class="car-b prev" type="button" aria-label="Previous" hidden>&#8249;</button><div class="posts car-track">${items.map((x) => card(x)).join("")}</div><button class="car-b next" type="button" aria-label="Next">&#8250;</button></div><div class="car-bar" aria-hidden="true"><span class="car-fill"></span><b class="car-n"></b></div>`;
+const carousel = (items, lvl = 3) => `<div class="car"><button class="car-b prev" type="button" aria-label="Previous" hidden>&#8249;</button><div class="posts car-track">${items.map((x) => card(x, lvl)).join("")}</div><button class="car-b next" type="button" aria-label="Next">&#8250;</button></div><div class="car-bar" aria-hidden="true"><span class="car-fill"></span><b class="car-n"></b></div>`;
 const carJs = `<script>(function(){document.querySelectorAll('.car').forEach(function(c){var tr=c.querySelector('.car-track'),pv=c.querySelector('.prev'),nx=c.querySelector('.next'),bar=c.nextElementSibling,f=bar.querySelector('.car-fill'),n=bar.querySelector('.car-n'),cs=tr.children;function u(){var m=tr.scrollWidth-tr.clientWidth,x=tr.scrollLeft,last=0,i;for(i=0;i<cs.length;i++){if(cs[i].offsetLeft+cs[i].offsetWidth-tr.offsetLeft<=x+tr.clientWidth+4)last=i+1}if(m<=4){c.classList.add('fit');bar.hidden=true;return}pv.hidden=x<=4;nx.hidden=x>=m-4;f.style.width=Math.max(10,Math.round((x+tr.clientWidth)/tr.scrollWidth*100))+'%';n.textContent=Math.max(last,1)+'/'+cs.length}function go(d){var w=cs[0].offsetWidth+22;tr.scrollBy({left:d*w,behavior:'smooth'})}pv.onclick=function(){go(-1)};nx.onclick=function(){go(1)};tr.addEventListener('scroll',function(){requestAnimationFrame(u)},{passive:true});addEventListener('resize',u);u()})})();</script>`;
 const latestSections = (self) => {
-  const a = tools.filter((x) => x !== self).slice(0, 3), b = posts.filter((x) => x !== self).slice(0, 3);
-  return (a.length ? `<section class="sec alt"><div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("toolsH")}</h2><p class="sec-p">${t("toolsP")}</p><div class="posts">${a.map((x) => card(x)).join("")}</div></div></section>` : "") +
-    (b.length ? `<section class="sec${a.length ? "" : " alt"}"><div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("postsH")}</h2><p class="sec-p">${t("postsP")}</p><div class="posts">${b.map((x) => card(x)).join("")}</div><p class="center"><a class="btn" href="${pre()}/blog">${t("viewAll")}</a></p></div></section>` : "");
+  const sc = self && self.data.category, same = (x) => !!sc && x !== self && x.data.category === sc;
+  const a = tools.filter(same).slice(0, 12), b = posts.filter(same).slice(0, 12);
+  return (a.length ? `<section class="sec alt"><div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("toolsH")}</h2><p class="sec-p">${t("toolsP")}</p>${carousel(a)}</div></section>` : "") +
+    (b.length ? `<section class="sec${a.length ? "" : " alt"}"><div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("postsH")}</h2><p class="sec-p">${t("postsP")}</p>${carousel(b)}<p class="center"><a class="btn" href="${pre()}/blog">${t("viewAll")}</a></p></div></section>` : "");
 };
 const ctaBand = (h, p) => `<section class="cta"><h2>${h}</h2><p>${p}</p><a class="btn" href="${homeP()}">${t("ctaBtn")}</a></section>`;
 
@@ -482,14 +483,14 @@ function buildLang(L) {
       article = article.replace('<h2 id="marriage-and-long-term-relationship-compatibility">', scoreGuide + '\n<h2 id="marriage-and-long-term-relationship-compatibility">');
       article = article.replace('<h2 id="birth-date-birth-month-and-age-difference">', midCta + '\n<h2 id="birth-date-birth-month-and-age-difference">');
     }
-    const latestPages = tools.slice(0, 6), latestPosts = posts.slice(0, 3);
+    const latestPages = tools, latestPosts = posts.slice(0, 12);
     const sections = [
       ["categories", `<div class="container"><h2 class="sec-h"><small>${t("exS")}</small>${t("exH")}</h2><p class="sec-p">${t("exP")}</p><div class="catgrid">${catCards()}</div></div>`],
       ["why", `<div class="container"><h2 class="sec-h"><small>${t("whyS")}</small>${t("whyH")}</h2><p class="sec-p">${t("whyP")}</p><div class="feats">${t("feats").map(([i, ti, d]) => `<div class="feat"><span class="ic" aria-hidden="true">${i}</span><div><b>${ti}</b><span class="d">${d}</span></div></div>`).join("")}</div></div>`],
-      ...(latestPages.length ? [["tools", `<div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("toolsH")}</h2><p class="sec-p">${t("toolsP")}</p>${carousel(latestPages)}</div>`]] : []),
-      ...(latestPosts.length ? [["latest", `<div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("postsH")}</h2><p class="sec-p">${t("postsP")}</p>${carousel(latestPosts)}<p class="center"><a class="btn" href="${pre()}/blog">${t("viewAll")}</a></p></div>`]] : []),
       ["how", `<div class="container"><h2 class="sec-h"><small>${t("howS")}</small>${t("howH")}</h2><p class="sec-p">${t("howP")}</p><div class="steps">${t("steps").map(([b, s], i) => `<div class="step"><i>${i + 1}</i><b>${b}</b><span>${s}</span></div>`).join("")}</div></div>`],
       ...(hasArticle ? [["guide", `<div class="prose card">${toc}${article}</div>`]] : []),
+      ...(latestPages.length ? [["tools", `<div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("toolsH")}</h2><p class="sec-p">${t("toolsP")}</p>${carousel(latestPages)}</div>`]] : []),
+      ...(latestPosts.length ? [["latest", `<div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("postsH")}</h2><p class="sec-p">${t("postsP")}</p>${carousel(latestPosts)}<p class="center"><a class="btn" href="${pre()}/blog">${t("viewAll")}</a></p></div>`]] : []),
     ];
     let flip = true;
     const bands = sections.map(([id, inner]) => `<section class="sec${(flip = !flip) ? "" : " alt"}" id="${id}">${inner}</section>`).join("\n");
@@ -529,7 +530,7 @@ ${bands}
     const has = catHas(L, c);
     const cp = pre() + "/" + c.slug;
     const body = pageHead({ h1: cf(c, "name"), lead: cf(c, "description"), crumbs: `<a href="${homeP()}">${t("home")}</a> › ${esc(cf(c, "name"))}` }) +
-      `<section class="sec"><div class="container">${hasText ? `<div class="prose" style="margin-bottom:${list.length ? 40 : 0}px">${html}</div>` : ""}${list.length ? `<div class="posts">${list.map((x) => card(x, 2)).join("")}</div>` : (hasText ? "" : `<p class="empty">${t("soon")}</p>`)}</div></section>`;
+      `<section class="sec">${hasText ? `<div class="prose" style="margin-bottom:${list.length ? 40 : 0}px">${html}</div>` : ""}<div class="container">${list.length ? carousel(list, 2) : (hasText ? "" : `<p class="empty">${t("soon")}</p>`)}</div></section>`;
     const catAlts = catHas("en", c) && catHas("fr", c) && LANGS.length > 1 ? { en: "/" + c.slug, fr: "/fr/" + c.slug } : null;
     write(outFile(cp), layout({ title: withBrand(cf(c, "title")), description: cf(c, "description"), path: cp, body, noindex: !has, alts: catAlts, schema: [breadcrumbLd([[t("home"), homeP()], [cf(c, "name"), cp]])] }));
     if (has) sitemap.push({ loc: cp, pri: "0.7", alts: catAlts });
@@ -540,7 +541,7 @@ ${bands}
     const bp = pre() + "/blog";
     const pills = `<ul class="pills">${cats.filter((c) => posts.some((p) => p.data.category === c.slug)).map((c) => `<li><a href="${pre()}/${c.slug}">${esc(cf(c, "name"))}</a></li>`).join("")}</ul>`;
     const body = pageHead({ h1: t("blogH1"), lead: t("blogLead"), crumbs: `<a href="${homeP()}">${t("home")}</a> › ${t("blog")}`, extra: posts.length ? pills : "" }) +
-      `<section class="sec"><div class="container">${posts.length ? `<div class="posts">${posts.map((x) => card(x, 2)).join("")}</div>` : `<p class="empty">${t("blogSoon")}</p>`}</div></section>`;
+      `<section class="sec"><div class="container">${posts.length ? `${carousel(posts, 2)}` : `<p class="empty">${t("blogSoon")}</p>`}</div></section>`;
     const blogAlts = LANGS.length > 1 && itemsAll.some((x) => x.type === "post" && x.lang === "en") && itemsAll.some((x) => x.type === "post" && x.lang === "fr") ? { en: "/blog", fr: "/fr/blog" } : null;
     write(outFile(bp), layout({ title: withBrand(t("blogTitle")), description: t("blogDesc"), path: bp, body, noindex: !posts.length, alts: blogAlts, schema: [breadcrumbLd([[t("home"), homeP()], [t("blog"), bp]]), { "@context": "https://schema.org", "@type": "Blog", name: NAME + " Blog", url: SITE + bp, inLanguage: L, blogPost: posts.slice(0, 20).map((p) => ({ "@type": "BlogPosting", headline: p.data.title, url: SITE + p.url, datePublished: p.date })) }] }));
     if (posts.length) sitemap.push({ loc: bp, pri: "0.8", mod: posts[0].date, alts: blogAlts });
