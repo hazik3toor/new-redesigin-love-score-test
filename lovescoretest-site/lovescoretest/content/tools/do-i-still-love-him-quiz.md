@@ -405,7 +405,7 @@ tool: >-
     ];
 
     var STAGE = {
-      dating: 'Since things are still fairly new, treat this as information, not destiny. Notice how you feel after your next few dates.',
+      dating: 'Since things are still fairly new, treat this as information, not a final answer. Notice how you feel after your next few dates.',
       relationship: 'In an established relationship, feelings move in seasons. Low patches often mean the connection needs tending, but consistently low scores are worth taking seriously.',
       married: 'After years together, love shifts from fireworks to something deeper. A low score often means the bond needs attention, such as time, honesty or outside support like couples counselling.',
       break: 'While you are on a break, avoid deciding on one emotional day. Give yourself a set window and notice how you feel when you imagine both outcomes.',
@@ -749,6 +749,7 @@ faqs:
       email, or personal details to take it, and your answers aren't linked to
       your identity, so you can respond honestly and privately.
 focus_keyword: do i still love him quiz
+description: "Take this do I still love him quiz to reflect on your feelings, habits and relationship patterns. For fun and reflection, not professional advice."
 description: Not sure how you feel? Take our do I still love him quiz to find
   out what your heart really wants. Free, quick, and honest results.
 menu_title: Do I Still Love Him

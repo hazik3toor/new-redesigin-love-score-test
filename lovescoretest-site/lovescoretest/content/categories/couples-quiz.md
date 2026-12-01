@@ -15,7 +15,7 @@ A good **couple quiz** does not grade your relationship. It starts a conversatio
 
 ## **Which Couple Quiz Should You Take?**
 
-Start with the question that feels closest to home. If you keep wondering about your own feelings, the [do I still love him quiz](/do-i-still-love-him-quiz) helps you sort love from habit. If you are single and wondering whether you are ready for a new relationship, try the [soulmate readiness test](/soulmate-readiness-test) instead. Both quizzes give a clear result you can reflect on at your own pace.
+Start with the question that feels closest to home. If you keep wondering about your own feelings, the [do I still love him quiz](/do-i-still-love-him-quiz) helps you sort love from habit. If you are single and wondering whether you are ready for a new relationship, try the [relationship readiness test](/relationship-readiness-test) instead. Both quizzes give a clear result you can reflect on at your own pace.
 
 ## **Couple Quizzes and Couple Tests**
 

@@ -46,7 +46,7 @@ tool: >-
   </div>
   <div class="ito-progwrap"><div class="ito-prog"><i id="ito-prog"></i></div><span class="ito-pct" id="ito-pct">0%</span></div>
   <div id="ito-body"></div>
-  <p class="ito-note">For fun and reflection only. No score can prove destiny.</p>
+  <p class="ito-note">For fun and reflection only. No score can prove a future.</p>
   </div>
   <script>
   (function(){
@@ -134,9 +134,9 @@ This **is this the one test** helps you pause and look at one relationship clear
 
 ## **What The One Really Means**
 
-People often ask whether a partner is **destiny** or simply a good match for real life. That question sounds romantic, yet daily **compatibility** matters more than one perfect moment, one spark, or one unforgettable weekend.
+People often ask whether a partner is **certainty** or simply a good match for real life. That question sounds romantic, yet daily **compatibility** matters more than one perfect moment, one spark, or one unforgettable weekend.
 
-The phrase **the one** suggests one **soulmate** was made only for you. Movies love that idea. Real couples usually describe something quieter: a **partner** whose habits, values and kindness fit ordinary days without constant struggle.
+The phrase **the one** suggests one **partner** was made only for you. Movies love that idea. Real couples usually describe something quieter: a **partner** whose habits, values and kindness fit ordinary days without constant struggle.
 
 **Certainty** rarely arrives all at once. It grows after boring Tuesdays, hard conversations and small promises kept. **Timing** matters too, because two people can be kind and still want different lives at very different speeds.
 

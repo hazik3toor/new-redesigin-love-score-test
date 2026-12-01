@@ -188,7 +188,7 @@ Healthy **boundaries** protect that **comfort zone** for both of you. One person
 
 **Chemistry** is the spark of **attraction**, and it can be loud at the start. Compatibility is quieter: it is whether your **habits**, **skills** and **choices** fit together on an ordinary Tuesday. Plenty of couples begin with modest **chemistry** that deepens, while others start with fireworks and later discover their **values** pull in opposite directions.
 
-That is why a questionnaire asks about real life instead of names or birthdays. If you enjoy the playful side too, our [love calculator by date of birth](/) and [love compatibility by name and zodiac](/love-compatibility-name-zodiac) are fun companions to this test. Just remember which one measures what: sparks are a feeling, while fit is a pattern you build together.
+That is why a questionnaire asks about real life instead of names or birthdays. If you enjoy the playful side too, our [love calculator](/) and [shared values compatibility test](/shared-values-compatibility-test) are useful companions to this test. Just remember which one measures what: sparks are a feeling, while fit is a pattern you build together.
 
 ## **How to Read Your Result**
 

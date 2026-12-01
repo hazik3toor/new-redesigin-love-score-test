@@ -14,7 +14,7 @@ Each calculator on this page asks short questions or uses a simple date count in
 
 ## Choose the Right Calculator
 
-The homepage [love calculator](/) summarizes communication, respect, shared values, responsibility and kindness. The [shared values compatibility test](/love-compatibility-name-zodiac) focuses on values, money, family and future goals. The [family and cultural values compatibility test](/family-and-cultural-values-compatibility-test) helps couples discuss expectations, traditions, boundaries and support. The [FLAMES reflection game](/flames-calculator) turns friendship, listening, appreciation, mutual respect, empathy and support into conversation prompts. The [relationship duration counter](/relationship-duration-counter) does not score love; it counts how long you have been together from a chosen start date.
+The homepage [love calculator](/) summarizes communication, respect, shared values, responsibility and kindness. The [shared values compatibility test](/shared-values-compatibility-test) focuses on values, money, family and future goals. The [family and cultural values compatibility test](/family-and-cultural-values-compatibility-test) helps couples discuss expectations, traditions, boundaries and support. The [FLAMES reflection game](/flames-reflection-game) turns friendship, listening, appreciation, mutual respect, empathy and support into conversation prompts. The [relationship duration counter](/relationship-duration-counter) does not score love; it counts how long you have been together from a chosen start date.
 
 ## How to Read Your Result
 

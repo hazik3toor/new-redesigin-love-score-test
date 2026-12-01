@@ -9,7 +9,7 @@ This free **love calculator** helps you reflect on compatibility through simple 
 
 The result is made for fun and reflection. It cannot know your history, your intentions or your future. A high score does not prove a couple will last, and a low score does not mean two people should separate.
 
-![Love calculator compatibility and communication test](/images/love-calculator-by-date-of-birth.webp "Love calculator compatibility and communication test")
+![Love calculator compatibility and communication test](/images/love-calculator-compatibility-test.webp "Love calculator compatibility and communication test")
 
 ## How the Love Calculator Works
 

@@ -123,9 +123,9 @@ faqs:
   - question: "What if I enjoy being single?"
     answer: >
       Then a low-pressure result may simply reflect your current preference. Being single can be a valid choice. Use the test only if you want to understand what might change later.
-  - question: "How is this different from the soulmate readiness test?"
+  - question: "How is this different from the relationship readiness test?"
     answer: >
-      This test looks at patterns that can affect dating, such as meeting people, opening up, filtering, and confidence. The soulmate readiness test focuses more on emotional readiness for a relationship.
+      This test looks at patterns that can affect dating, such as meeting people, opening up, filtering, and confidence. The relationship readiness test focuses more on emotional readiness for a relationship.
   - question: "Are my answers private?"
     answer: >
       Yes. Your answers stay in your browser while you take the test. No sign-up is required, and the result is generated on the page.
@@ -161,7 +161,7 @@ Four **areas** organize the **result**: **guardedness**, **standards**, **confid
 
 Your **answers** stay in your **browser**, and the test takes about two **minutes**. No sign-up is needed. Treat the **result** as **reflection**, not a label, because twelve answers cannot explain a whole romantic life story.
 
-If **readiness** feels like the central issue, our [soulmate readiness test](/soulmate-readiness-test) explores emotional availability more directly. This page is broader: it compares protection, filtering, self-belief, and **pace** across everyday dating choices in real life today.
+If **readiness** feels like the central issue, our [relationship readiness test](/relationship-readiness-test) explores emotional availability more directly. This page is broader: it compares protection, filtering, self-belief, and **pace** across everyday dating choices in real life today.
 
 The **entertainment** disclaimer matters: this is not a **diagnosis**, therapy, or professional advice. It simply organizes familiar moments into four **areas**, helping you choose one gentle experiment instead of blaming your whole personality right now.
 

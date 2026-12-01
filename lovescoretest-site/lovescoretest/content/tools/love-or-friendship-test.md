@@ -171,7 +171,7 @@ Love and friendship overlap because both grow through **trust**, shared jokes, l
 
 Loneliness can imitate romance for a while, because attention feels warmer when life is empty. A kind friend may look like a partner simply because they arrive during a tender, uncertain season, over several weeks.
 
-Habit also blurs the line, since repeated comfort can feel like destiny after many months. The question is whether you want this person, or only the familiar feeling they reliably bring you, in ordinary moments.
+Habit also blurs the line, since repeated comfort can feel like certainty after many months. The question is whether you want this person, or only the familiar feeling they reliably bring you, in ordinary moments.
 
 **Jealousy** can mislead too, because losing status, time, or importance hurts even without love. Separate wounded pride from romantic desire by asking what exactly feels threatened when they choose someone else, without blame or pressure.
 
