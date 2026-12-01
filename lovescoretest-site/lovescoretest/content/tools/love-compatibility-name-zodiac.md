@@ -50,18 +50,18 @@ tool: >-
   <script>
   (function(){
   var svcQ=[
-{a:"Values",q:"Our core values align."},
-{a:"Values",q:"We respect each other's priorities."},
-{a:"Money",q:"We agree on spending."},
-{a:"Money",q:"We discuss money calmly."},
-{a:"Family",q:"Family expectations feel clear."},
-{a:"Family",q:"We respect family boundaries."},
-{a:"Goals",q:"Our future goals align."},
-{a:"Goals",q:"We plan steps together."},
-{a:"Responsibility",q:"We keep our promises."},
-{a:"Responsibility",q:"We share duties fairly."},
-{a:"Repair",q:"We repair after conflict."},
-{a:"Repair",q:"Apologies lead to change."}
+  {a:"Values",q:"Our core values align."},
+  {a:"Values",q:"We respect each other's priorities."},
+  {a:"Money",q:"We agree on spending."},
+  {a:"Money",q:"We discuss money calmly."},
+  {a:"Family",q:"Family expectations feel clear."},
+  {a:"Family",q:"We respect family boundaries."},
+  {a:"Goals",q:"Our future goals align."},
+  {a:"Goals",q:"We plan steps together."},
+  {a:"Responsibility",q:"We keep our promises."},
+  {a:"Responsibility",q:"We share duties fairly."},
+  {a:"Repair",q:"We repair after conflict."},
+  {a:"Repair",q:"Apologies lead to change."}
   ];
   var svcOpts=[["Never",0],["Sometimes",1],["Often",2],["Always",3]];
   var svcBody=document.getElementById("svc-body"),svcProg=document.getElementById("svc-prog"),svcPct=document.getElementById("svc-pct");

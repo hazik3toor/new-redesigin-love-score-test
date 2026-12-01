@@ -50,18 +50,18 @@ tool: >-
   <script>
   (function(){
   var fcvQ=[
-{a:"Expectations",q:"Family expectations feel clear."},
-{a:"Expectations",q:"We discuss family duties."},
-{a:"Traditions",q:"We respect each other's traditions."},
-{a:"Traditions",q:"Celebrations feel fair."},
-{a:"Boundaries",q:"Our privacy feels protected."},
-{a:"Boundaries",q:"We present united boundaries."},
-{a:"Respect",q:"Backgrounds are treated respectfully."},
-{a:"Respect",q:"We listen without mocking."},
-{a:"Support",q:"We support family needs fairly."},
-{a:"Support",q:"Limits are discussed honestly."},
-{a:"Communication",q:"Family topics stay calm."},
-{a:"Communication",q:"We solve differences together."}
+  {a:"Expectations",q:"Family expectations feel clear."},
+  {a:"Expectations",q:"We discuss family duties."},
+  {a:"Traditions",q:"We respect each other's traditions."},
+  {a:"Traditions",q:"Celebrations feel fair."},
+  {a:"Boundaries",q:"Our privacy feels protected."},
+  {a:"Boundaries",q:"We present united boundaries."},
+  {a:"Respect",q:"Backgrounds are treated respectfully."},
+  {a:"Respect",q:"We listen without mocking."},
+  {a:"Support",q:"We support family needs fairly."},
+  {a:"Support",q:"Limits are discussed honestly."},
+  {a:"Communication",q:"Family topics stay calm."},
+  {a:"Communication",q:"We solve differences together."}
   ];
   var fcvOpts=[["Never",0],["Sometimes",1],["Often",2],["Always",3]];
   var fcvBody=document.getElementById("fcv-body"),fcvProg=document.getElementById("fcv-prog"),fcvPct=document.getElementById("fcv-pct");
