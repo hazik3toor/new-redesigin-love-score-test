@@ -483,7 +483,7 @@ function buildLang(L) {
       article = article.replace('<h2 id="marriage-and-long-term-relationship-compatibility">', scoreGuide + '\n<h2 id="marriage-and-long-term-relationship-compatibility">');
       article = article.replace('<h2 id="birth-date-birth-month-and-age-difference">', midCta + '\n<h2 id="birth-date-birth-month-and-age-difference">');
     }
-    const latestPages = tools.slice(0, 6), latestPosts = posts.slice(0, 3);
+    const latestPages = tools, latestPosts = posts.slice(0, 12);
     const sections = [
       ["categories", `<div class="container"><h2 class="sec-h"><small>${t("exS")}</small>${t("exH")}</h2><p class="sec-p">${t("exP")}</p><div class="catgrid">${catCards()}</div></div>`],
       ["why", `<div class="container"><h2 class="sec-h"><small>${t("whyS")}</small>${t("whyH")}</h2><p class="sec-p">${t("whyP")}</p><div class="feats">${t("feats").map(([i, ti, d]) => `<div class="feat"><span class="ic" aria-hidden="true">${i}</span><div><b>${ti}</b><span class="d">${d}</span></div></div>`).join("")}</div></div>`],
