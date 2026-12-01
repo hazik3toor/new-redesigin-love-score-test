@@ -126,7 +126,7 @@ updated: 2026-12-01
 draft: false
 focus_keyword: "shared values compatibility test"
 ---
-This **shared values compatibility test** helps you check practical **alignment** across **values**, **money**, **family**, **goals**, **responsibility**, and **repair**. Answer honestly, read the area scores, and use the result for reflection and conversation, not judgment.
+This **shared values compatibility test** helps you check practical **alignment** across **values**, **money**, **family**, **goals**, **responsibility**, and **repair**. Answer honestly, read the area scores, and use the result for reflection and conversation, not a verdict.
 
 ![shared values compatibility test](/images/shared-values-compatibility-test.webp "shared values compatibility test")
 
