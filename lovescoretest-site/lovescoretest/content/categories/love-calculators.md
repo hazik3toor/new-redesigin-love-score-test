@@ -2,18 +2,18 @@
 name: Love Calculators
 icon: ❤️
 order: 3
-blurb: Compatibility calculators by name, zodiac and birth date.
-title: "Love Calculators: Compatibility by Name & Birth Date"
-description: "Free love calculators to check compatibility by name, zodiac sign and date of birth, plus the FLAMES game. Just for fun, no sign-up needed."
+blurb: Compatibility calculators for communication, values and reflection.
+title: "Love Calculators: Compatibility and Communication Tests"
+description: "Free love calculators to reflect on compatibility, communication, shared values and everyday relationship patterns. Just for fun, no sign-up needed."
 ---
-Love calculators give a quick, playful compatibility reading from simple inputs such as birth dates, names, zodiac signs or a start date. They are best used as conversation starters: enter the details, read the result, and talk about what feels true or funny.
+Love calculators give a quick compatibility reflection from simple answers about communication, respect, shared values and everyday care. They are best used as conversation starters: answer honestly, read the result, and talk about what feels true or needs attention.
 
 ## Choose the Right Calculator
 
-The homepage [love calculator by date of birth](/) compares two birthdays using zodiac signs and numerology. The [love compatibility test by name and zodiac](/love-compatibility-name-zodiac) is better when you want a name-based reading with sign choices. The [FLAMES calculator](/flames-calculator) is a classic letter game for a light result. The [relationship duration counter](/relationship-duration-counter) does not score love; it counts how long you have been together from a chosen start date.
+The homepage [love calculator](/) summarizes communication, respect, shared values, responsibility and kindness. The [shared values compatibility test](/love-compatibility-name-zodiac) focuses on values, money, family and future goals. The [FLAMES reflection game](/flames-calculator) turns friendship, listening, appreciation, mutual respect, empathy and support into conversation prompts. The [relationship duration counter](/relationship-duration-counter) does not score love; it counts how long you have been together from a chosen start date.
 
 ## What These Calculators Can and Cannot Do
 
-These tools use simple rules in your browser. They can produce a score, a percentage or a count, but they cannot measure real feelings, predict a relationship or decide whether two people belong together. Treat every result as entertainment, and judge compatibility by communication, respect, trust and everyday behavior.
+These tools use your answers in your browser. They can produce a reflection score, but they cannot measure real feelings, predict a relationship or decide whether two people belong together. Treat every result as entertainment and reflection, and judge compatibility by communication, respect, responsibility and everyday behavior.
 
-All calculators here are free and need no sign-up. If you want question-based reflection instead of a calculator, browse the [couple tests](/couple-tests) or [couples quiz](/couples-quiz) pages.
+All calculators here are free and need no sign-up. If you want more question-based reflection, browse the [couple tests](/couple-tests) or [couples quiz](/couples-quiz) pages.

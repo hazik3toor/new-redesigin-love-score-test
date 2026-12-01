@@ -160,18 +160,18 @@ const T = {
     tag: "Free love and compatibility calculators, quizzes and guides. Just for fun.", cp: "For entertainment purposes only.", seeAll: "See all",
     minRead: "min read", one: "item", many: "items", exploreBtn: "Explore", latest: "Latest",
     toolsH: "Tools &amp; pages", toolsP: "Try more free relationship tools and quizzes.", postsH: "Articles from the blog", postsP: "Fresh relationship and compatibility reads.", viewAll: "View all articles",
-    ctaBtn: "Try the calculator ♥", checkScore: "Check your love score", checkSub: "Free birth date compatibility calculator.", soon: "Pages and articles for this category are coming soon.",
-    blogH1: "Love & Relationship Blog", blogLead: "Guides on compatibility, zodiac signs, numerology and building a healthy relationship.", blogTitle: "Love & Relationship Blog", blogDesc: "Read guides on love compatibility, zodiac signs, numerology and healthy relationships from LoveScoreTest.", blogSoon: "New articles are coming soon.",
-    badge: "♥ Free love calculator", lead: "Enter two birth dates to see your love score, zodiac match and compatibility in seconds.",
+    ctaBtn: "Try the calculator ♥", checkScore: "Check your love score", checkSub: "Free compatibility and communication test.", soon: "Pages and articles for this category are coming soon.",
+    blogH1: "Love & Relationship Blog", blogLead: "Guides on compatibility, communication, shared values and building a healthy relationship.", blogTitle: "Love & Relationship Blog", blogDesc: "Read guides on love compatibility, communication, shared values and healthy relationships from LoveScoreTest.", blogSoon: "New articles are coming soon.",
+    badge: "♥ Free love calculator", lead: "Answer a few short questions to see your compatibility, communication and shared-values reflection in seconds.",
     chips: ["100% free", "No sign-up", "Private, runs in your browser", "Instant result"],
-    feats: [["🎯", "Instant results", "Get your love score in seconds. No waiting, no sign-up."], ["🔒", "Private by design", "Everything runs in your browser. Names and dates are never saved."], ["♈", "Zodiac + numerology", "Compares sun signs and Life Path numbers for a playful reading."], ["📊", "5 love insights", "Love, intimacy, marriage, communication and friendship scores."], ["📱", "Works on any device", "Fast, light and mobile friendly, with light and dark mode."], ["💬", "Made for conversation", "Use your result as a fun talking point, not a verdict."]],
+    feats: [["🎯", "Instant results", "Get your love score in seconds. No waiting, no sign-up."], ["🔒", "Private by design", "Everything runs in your browser. Answers are never saved."], ["💬", "Communication + values", "Reflects on listening, respect, shared values and responsibility."], ["📊", "5 reflection areas", "Communication, respect, shared values, responsibility and kindness scores."], ["📱", "Works on any device", "Fast, light and mobile friendly, with light and dark mode."], ["💬", "Made for conversation", "Use your result as a fun talking point, not a verdict."]],
     exS: "Explore", exH: "Find your next test", exP: "Pick a category to try more love tests, quizzes and calculators with your partner.",
     whyS: "Why LoveScoreTest", whyH: "Simple, private and fun", whyP: "Built to be fast and easy to use, on any phone or computer.",
     howS: "How it works", howH: "Your love score in 3 steps", howP: "It takes about ten seconds.",
-    steps: [["Enter birth dates", "Add both dates of birth. Names are optional."], ["Tap calculate", "We compare zodiac signs and numerology instantly."], ["Read your score", "See overall love plus love, marriage, communication and friendship."]],
+    steps: [["Answer questions", "Choose the answer closest to your relationship today."], ["Tap calculate", "We summarize communication, respect and shared values instantly."], ["Read your score", "See overall compatibility plus communication, respect, values, responsibility and kindness."]],
     endH: "Ready to check your love score?", endP: "It takes ten seconds and it is free.",
     toc: (n) => `In this article (${n} sections)`,
-    calc: { aria: "Love calculator by date of birth", p1: "Partner 1", p2: "Partner 2", name: "Name (optional)", ph1: "Your name", ph2: "Partner's name", dob: "Date of birth", go: "Calculate Love Score ♥", note: "Just for fun: a playful reading based on zodiac signs and numerology, not a scientific result.", again: "Check another couple" },
+    calc: { aria: "Love calculator compatibility and communication test", p1: "Communication", p2: "Values and care", name: "Answer", ph1: "", ph2: "", dob: "Answer", go: "Calculate Love Score ♥", note: "For fun and reflection only: based on your answers, not a prediction or professional advice.", again: "Try again" },
   },
   fr: {
     skip: "Aller au contenu", blog: "Blog", home: "Accueil", cats: "Catégories", explore: "Explorer", rss: "Flux RSS", info: "Informations", language: "Langue",
@@ -410,21 +410,20 @@ ${body.includes("car-track") ? carJs : ""}</body></html>`;
 }
 const breadcrumbLd = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([name, p], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE + p })) });
 const pageHead = ({ h1, lead, icon, crumbs, extra = "" }) => `<section class="phead"><div class="container">${crumbs ? `<p class="crumbs">${crumbs}</p>` : ""}${icon ? `<div class="ic" aria-hidden="true">${icon}</div>` : ""}<h1>${esc(h1)}</h1>${lead ? `<p>${esc(lead)}</p>` : ""}${extra}</div></section>`;
-const carousel = (items, lvl = 3) => `<div class="car"><button class="car-b prev" type="button" aria-label="Previous" hidden>&#8249;</button><div class="posts car-track">${items.map((x) => card(x, lvl)).join("")}</div><button class="car-b next" type="button" aria-label="Next">&#8250;</button></div><div class="car-bar" aria-hidden="true"><span class="car-fill"></span><b class="car-n"></b></div>`;
+const carousel = (items) => `<div class="car"><button class="car-b prev" type="button" aria-label="Previous" hidden>&#8249;</button><div class="posts car-track">${items.map((x) => card(x)).join("")}</div><button class="car-b next" type="button" aria-label="Next">&#8250;</button></div><div class="car-bar" aria-hidden="true"><span class="car-fill"></span><b class="car-n"></b></div>`;
 const carJs = `<script>(function(){document.querySelectorAll('.car').forEach(function(c){var tr=c.querySelector('.car-track'),pv=c.querySelector('.prev'),nx=c.querySelector('.next'),bar=c.nextElementSibling,f=bar.querySelector('.car-fill'),n=bar.querySelector('.car-n'),cs=tr.children;function u(){var m=tr.scrollWidth-tr.clientWidth,x=tr.scrollLeft,last=0,i;for(i=0;i<cs.length;i++){if(cs[i].offsetLeft+cs[i].offsetWidth-tr.offsetLeft<=x+tr.clientWidth+4)last=i+1}if(m<=4){c.classList.add('fit');bar.hidden=true;return}pv.hidden=x<=4;nx.hidden=x>=m-4;f.style.width=Math.max(10,Math.round((x+tr.clientWidth)/tr.scrollWidth*100))+'%';n.textContent=Math.max(last,1)+'/'+cs.length}function go(d){var w=cs[0].offsetWidth+22;tr.scrollBy({left:d*w,behavior:'smooth'})}pv.onclick=function(){go(-1)};nx.onclick=function(){go(1)};tr.addEventListener('scroll',function(){requestAnimationFrame(u)},{passive:true});addEventListener('resize',u);u()})})();</script>`;
 const latestSections = (self) => {
-  const sc = self && self.data.category, same = (x) => !!sc && x !== self && x.data.category === sc;
-  const a = tools.filter(same).slice(0, 12), b = posts.filter(same).slice(0, 12);
-  return (a.length ? `<section class="sec alt"><div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("toolsH")}</h2><p class="sec-p">${t("toolsP")}</p>${carousel(a)}</div></section>` : "") +
-    (b.length ? `<section class="sec${a.length ? "" : " alt"}"><div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("postsH")}</h2><p class="sec-p">${t("postsP")}</p>${carousel(b)}<p class="center"><a class="btn" href="${pre()}/blog">${t("viewAll")}</a></p></div></section>` : "");
+  const a = tools.filter((x) => x !== self).slice(0, 3), b = posts.filter((x) => x !== self).slice(0, 3);
+  return (a.length ? `<section class="sec alt"><div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("toolsH")}</h2><p class="sec-p">${t("toolsP")}</p><div class="posts">${a.map((x) => card(x)).join("")}</div></div></section>` : "") +
+    (b.length ? `<section class="sec${a.length ? "" : " alt"}"><div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("postsH")}</h2><p class="sec-p">${t("postsP")}</p><div class="posts">${b.map((x) => card(x)).join("")}</div><p class="center"><a class="btn" href="${pre()}/blog">${t("viewAll")}</a></p></div></section>` : "");
 };
 const ctaBand = (h, p) => `<section class="cta"><h2>${h}</h2><p>${p}</p><a class="btn" href="${homeP()}">${t("ctaBtn")}</a></section>`;
 
 const calculatorHtml = () => { const c = T[cur].calc; return `<section class="calc" aria-label="${c.aria}">
 <form id="lc-form" novalidate>
 <div class="pair">
-<div class="col"><b>${c.p1}</b><label>${c.name}<input name="n1" maxlength="30" autocomplete="off" placeholder="${c.ph1}"></label><label>${c.dob}<input type="date" name="d1" required min="1900-01-01"></label></div>
-<div class="col"><b>${c.p2}</b><label>${c.name}<input name="n2" maxlength="30" autocomplete="off" placeholder="${c.ph2}"></label><label>${c.dob}<input type="date" name="d2" required min="1900-01-01"></label></div>
+<div class="col"><b>${c.p1}</b><label>We listen to each other<select name="q1" required><option value="">Choose</option><option value="0">Never</option><option value="1">Sometimes</option><option value="2">Often</option><option value="3">Always</option></select></label><label>We speak respectfully<select name="q2" required><option value="">Choose</option><option value="0">Never</option><option value="1">Sometimes</option><option value="2">Often</option><option value="3">Always</option></select></label><label>We repair after conflict<select name="q3" required><option value="">Choose</option><option value="0">Never</option><option value="1">Sometimes</option><option value="2">Often</option><option value="3">Always</option></select></label></div>
+<div class="col"><b>${c.p2}</b><label>We share core values<select name="q4" required><option value="">Choose</option><option value="0">Never</option><option value="1">Sometimes</option><option value="2">Often</option><option value="3">Always</option></select></label><label>We act responsibly<select name="q5" required><option value="">Choose</option><option value="0">Never</option><option value="1">Sometimes</option><option value="2">Often</option><option value="3">Always</option></select></label><label>We show everyday kindness<select name="q6" required><option value="">Choose</option><option value="0">Never</option><option value="1">Sometimes</option><option value="2">Often</option><option value="3">Always</option></select></label></div>
 </div>
 <p class="err" id="lc-err" role="alert"></p>
 <button class="go" type="submit">${c.go}</button>
@@ -443,7 +442,7 @@ const scoreGuide = `<aside class="guide" aria-labelledby="score-guide"><h2 id="s
 <tr><th scope="row">72% – 84%</th><td>Good compatibility with real potential.</td></tr>
 <tr><th scope="row">60% – 71%</th><td>A balanced match: differences can help you grow.</td></tr>
 <tr><th scope="row">Below 60%</th><td>Different styles: communication will matter most.</td></tr></tbody></table></aside>`;
-const midCta = `<div class="mid"><b>Haven't tried it yet?</b><p>Enter two birth dates and see your love score in seconds.</p><a class="btn" href="#main">Calculate now ♥</a></div>`;
+const midCta = `<div class="mid"><b>Haven't tried it yet?</b><p>Answer a few short questions and see your love score in seconds.</p><a class="btn" href="#main">Calculate now ♥</a></div>`;
 
 // ---------- write ----------
 fs.rmSync(dist, { recursive: true, force: true });
@@ -483,14 +482,14 @@ function buildLang(L) {
       article = article.replace('<h2 id="marriage-and-long-term-relationship-compatibility">', scoreGuide + '\n<h2 id="marriage-and-long-term-relationship-compatibility">');
       article = article.replace('<h2 id="birth-date-birth-month-and-age-difference">', midCta + '\n<h2 id="birth-date-birth-month-and-age-difference">');
     }
-    const latestPages = tools, latestPosts = posts.slice(0, 12);
+    const latestPages = tools.slice(0, 6), latestPosts = posts.slice(0, 3);
     const sections = [
       ["categories", `<div class="container"><h2 class="sec-h"><small>${t("exS")}</small>${t("exH")}</h2><p class="sec-p">${t("exP")}</p><div class="catgrid">${catCards()}</div></div>`],
       ["why", `<div class="container"><h2 class="sec-h"><small>${t("whyS")}</small>${t("whyH")}</h2><p class="sec-p">${t("whyP")}</p><div class="feats">${t("feats").map(([i, ti, d]) => `<div class="feat"><span class="ic" aria-hidden="true">${i}</span><div><b>${ti}</b><span class="d">${d}</span></div></div>`).join("")}</div></div>`],
-      ["how", `<div class="container"><h2 class="sec-h"><small>${t("howS")}</small>${t("howH")}</h2><p class="sec-p">${t("howP")}</p><div class="steps">${t("steps").map(([b, s], i) => `<div class="step"><i>${i + 1}</i><b>${b}</b><span>${s}</span></div>`).join("")}</div></div>`],
-      ...(hasArticle ? [["guide", `<div class="prose card">${toc}${article}</div>`]] : []),
       ...(latestPages.length ? [["tools", `<div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("toolsH")}</h2><p class="sec-p">${t("toolsP")}</p>${carousel(latestPages)}</div>`]] : []),
       ...(latestPosts.length ? [["latest", `<div class="container"><h2 class="sec-h"><small>${t("latest")}</small>${t("postsH")}</h2><p class="sec-p">${t("postsP")}</p>${carousel(latestPosts)}<p class="center"><a class="btn" href="${pre()}/blog">${t("viewAll")}</a></p></div>`]] : []),
+      ["how", `<div class="container"><h2 class="sec-h"><small>${t("howS")}</small>${t("howH")}</h2><p class="sec-p">${t("howP")}</p><div class="steps">${t("steps").map(([b, s], i) => `<div class="step"><i>${i + 1}</i><b>${b}</b><span>${s}</span></div>`).join("")}</div></div>`],
+      ...(hasArticle ? [["guide", `<div class="prose card">${toc}${article}</div>`]] : []),
     ];
     let flip = true;
     const bands = sections.map(([id, inner]) => `<section class="sec${(flip = !flip) ? "" : " alt"}" id="${id}">${inner}</section>`).join("\n");
@@ -506,7 +505,7 @@ ${bands}
     const schema = [{ "@context": "https://schema.org", "@graph": [
       org, website,
       { "@type": "WebPage", "@id": SITE + hp + "#webpage", url: SITE + hp, name: hm.data.title, description: hm.data.description, isPartOf: { "@id": SITE + "/#website" }, primaryImageOfPage: { "@type": "ImageObject", url: SITE + "/og-image.jpg" }, inLanguage: L },
-      { "@type": "WebApplication", name: L === "fr" ? "Calculateur d'amour par date de naissance" : "Love Calculator by Date of Birth", url: SITE + hp, applicationCategory: "LifestyleApplication", operatingSystem: "Any", inLanguage: L, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } },
+      { "@type": "WebApplication", name: L === "fr" ? "Calculateur d'amour" : "Love Calculator", url: SITE + hp, applicationCategory: "LifestyleApplication", operatingSystem: "Any", inLanguage: L, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } },
       ...(faqs.length ? [{ "@type": "FAQPage", mainEntity: faqs }] : []),
     ] }];
     write(outFile(hp), layout({ title: withBrand(hm.data.title), description: hm.data.description, path: hp, body, schema, withCalc: true, alts: homeAlts }));
@@ -530,7 +529,7 @@ ${bands}
     const has = catHas(L, c);
     const cp = pre() + "/" + c.slug;
     const body = pageHead({ h1: cf(c, "name"), lead: cf(c, "description"), crumbs: `<a href="${homeP()}">${t("home")}</a> › ${esc(cf(c, "name"))}` }) +
-      `<section class="sec">${hasText ? `<div class="prose" style="margin-bottom:${list.length ? 40 : 0}px">${html}</div>` : ""}<div class="container">${list.length ? carousel(list, 2) : (hasText ? "" : `<p class="empty">${t("soon")}</p>`)}</div></section>`;
+      `<section class="sec"><div class="container">${hasText ? `<div class="prose" style="margin-bottom:${list.length ? 40 : 0}px">${html}</div>` : ""}${list.length ? `<div class="posts">${list.map((x) => card(x, 2)).join("")}</div>` : (hasText ? "" : `<p class="empty">${t("soon")}</p>`)}</div></section>`;
     const catAlts = catHas("en", c) && catHas("fr", c) && LANGS.length > 1 ? { en: "/" + c.slug, fr: "/fr/" + c.slug } : null;
     write(outFile(cp), layout({ title: withBrand(cf(c, "title")), description: cf(c, "description"), path: cp, body, noindex: !has, alts: catAlts, schema: [breadcrumbLd([[t("home"), homeP()], [cf(c, "name"), cp]])] }));
     if (has) sitemap.push({ loc: cp, pri: "0.7", alts: catAlts });
@@ -541,7 +540,7 @@ ${bands}
     const bp = pre() + "/blog";
     const pills = `<ul class="pills">${cats.filter((c) => posts.some((p) => p.data.category === c.slug)).map((c) => `<li><a href="${pre()}/${c.slug}">${esc(cf(c, "name"))}</a></li>`).join("")}</ul>`;
     const body = pageHead({ h1: t("blogH1"), lead: t("blogLead"), crumbs: `<a href="${homeP()}">${t("home")}</a> › ${t("blog")}`, extra: posts.length ? pills : "" }) +
-      `<section class="sec"><div class="container">${posts.length ? `${carousel(posts, 2)}` : `<p class="empty">${t("blogSoon")}</p>`}</div></section>`;
+      `<section class="sec"><div class="container">${posts.length ? `<div class="posts">${posts.map((x) => card(x, 2)).join("")}</div>` : `<p class="empty">${t("blogSoon")}</p>`}</div></section>`;
     const blogAlts = LANGS.length > 1 && itemsAll.some((x) => x.type === "post" && x.lang === "en") && itemsAll.some((x) => x.type === "post" && x.lang === "fr") ? { en: "/blog", fr: "/fr/blog" } : null;
     write(outFile(bp), layout({ title: withBrand(t("blogTitle")), description: t("blogDesc"), path: bp, body, noindex: !posts.length, alts: blogAlts, schema: [breadcrumbLd([[t("home"), homeP()], [t("blog"), bp]]), { "@context": "https://schema.org", "@type": "Blog", name: NAME + " Blog", url: SITE + bp, inLanguage: L, blogPost: posts.slice(0, 20).map((p) => ({ "@type": "BlogPosting", headline: p.data.title, url: SITE + p.url, datePublished: p.date })) }] }));
     if (posts.length) sitemap.push({ loc: bp, pri: "0.8", mod: posts[0].date, alts: blogAlts });
@@ -571,9 +570,10 @@ ${bands}
     const main = isPost
       ? { "@context": "https://schema.org", "@type": "BlogPosting", headline: p.data.title, description: p.data.description || "", image: [img], datePublished: p.date, dateModified: String(p.data.updated || p.date).slice(0, 10), author: { "@type": "Organization", name: NAME, url: SITE + "/" }, publisher: { "@type": "Organization", name: NAME, logo: { "@type": "ImageObject", url: SITE + "/apple-touch-icon.png" } }, mainEntityOfPage: url, inLanguage: L }
       : { "@context": "https://schema.org", "@type": isApp ? ["WebPage", "WebApplication"] : "WebPage", ...(isApp ? { applicationCategory: "LifestyleApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } } : {}), name: p.data.title, description: p.data.description || "", url, image: img, isPartOf: { "@id": SITE + "/#website" }, inLanguage: L };
+    const articleLd = isPost ? null : { "@context": "https://schema.org", "@type": "Article", headline: p.data.title, description: p.data.description || "", image: [img], datePublished: p.date, dateModified: String(p.data.updated || p.date).slice(0, 10), author: { "@type": "Organization", name: NAME, url: SITE + "/" }, publisher: { "@type": "Organization", name: NAME, logo: { "@type": "ImageObject", url: SITE + "/apple-touch-icon.png" } }, mainEntityOfPage: url, inLanguage: L };
     const cp = LANGS.length > 1 ? counterpart(p) : null;
     const alts = cp ? { [L]: p.url, [cp.lang]: cp.url } : null;
-    write(outFile(p.url), layout({ title: (p.data.seo_title && String(p.data.seo_title).trim()) || withBrand(p.data.title), description: p.data.description || "", path: p.url, body, ogImage: img, ogType: isPost ? "article" : "website", schema: [crumbLd, main], withCalc: hasCalc, alts }));
+    write(outFile(p.url), layout({ title: (p.data.seo_title && String(p.data.seo_title).trim()) || withBrand(p.data.title), description: p.data.description || "", path: p.url, body, ogImage: img, ogType: isPost ? "article" : "website", schema: [crumbLd, main, ...(articleLd ? [articleLd] : [])], withCalc: hasCalc, alts }));
     sitemap.push({ loc: p.url, pri: isPost ? "0.8" : "0.9", mod: String(p.data.updated || p.date).slice(0, 10), alts });
   }
   console.log(`${L}: faq ${stats.faq}, toc ${stats.toc}, links added ${stats.links}, pages ${tools.length}, posts ${posts.length}`);
