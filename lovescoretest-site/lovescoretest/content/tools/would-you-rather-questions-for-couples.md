@@ -69,7 +69,7 @@ Would you rather wear mismatched socks proudly or carry a tiny umbrella indoors?
 
 ## **Romantic Questions for Closer Moments**
 
-Would you rather receive a **heartfelt** **compliment** at breakfast or a **surprise** note at bedtime? Would you rather share a slow **embrace** or a **tender** forehead **kiss**? **Affection** grows through noticed details again and again.
+Would you rather receive a **heartfelt** **compliment** at breakfast or a **surprise** note at bedtime? Would you rather share a warm greeting or a **tender** bedtime **message**? **Affection** grows through noticed details again and again.
 
 Would you rather plan a **romantic** picnic or receive one planned secretly? Would you rather **cherish** one quiet ritual or invent a new one? **Closeness** often hides inside repeated **tender** choices made with real care.
 
@@ -77,7 +77,7 @@ Would you rather hear why I admire you or tell me first? Would you rather trade 
 
 Would you rather slow dance in socks or stargaze from the porch? Would you rather exchange one **compliment** daily or one **surprise** weekly? **Romantic** **closeness** thrives when appreciation stays specific and never feels rushed tonight.
 
-Would you rather receive a slower hello **kiss** or goodbye **kiss**? Would you rather keep one photo you **cherish** nearby or one **heartfelt** letter? **Intimate** **embrace** moments can make **longing** feel safely answered tonight together.
+Would you rather receive a slower hello **message** or goodbye **message**? Would you rather keep one photo you **cherish** nearby or one **heartfelt** letter? **Gentle** **kindness** moments can make **longing** feel safely answered tonight together.
 
 ## **Deep Questions About Values and Future**
 

@@ -3,7 +3,7 @@ title: "Disclaimer - LoveScoreTest.com"
 h1: "Disclaimer"
 description: "Disclaimer for LoveScoreTest.com: our love calculators, quizzes and compatibility tests are for entertainment only and are not professional advice."
 ---
-Last updated: November 25, 2026
+Last updated: December 1, 2026
 
 Please read this disclaimer before using LoveScoreTest.com ("we," "our," "this site").
 
@@ -13,7 +13,7 @@ All love calculators, compatibility scores, quizzes and tests on this site are m
 
 ## Not professional advice
 
-Nothing on this site is medical, psychological, relationship-counseling, legal or financial advice. If you are facing a serious problem in a relationship, please talk to a qualified professional or a trusted person.
+Nothing on this site is medical, psychological, relationship-counseling, legal, financial or religious advice. This site does not provide Islamic rulings and does not claim knowledge of destiny or unseen matters. If you are facing a serious problem in a relationship, please talk to a qualified professional or a trusted person.
 
 ## No guarantee of accuracy
 
