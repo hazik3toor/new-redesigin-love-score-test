@@ -3,6 +3,9 @@ title: "Rapid Fire Questions for Couples: Quick Game Ideas"
 slug: rapid-fire-questions-for-couples
 category: couples-quiz
 calculator: none
+tool: >-
+  <div id="rfc-app"><style>#rfc-app{font-family:inherit;color:#241332;max-width:680px;margin:0 auto}#rfc-app .rfc-card{background:#fff;border:1px solid #f0dfe9;border-radius:24px;padding:22px;box-shadow:0 14px 34px -16px rgba(190,24,93,.35);text-align:center}#rfc-app h2{margin:0 0 8px;font-size:26px}#rfc-app p{color:#6b5b7a}#rfc-app .rfc-prompt{font-size:24px;font-weight:900;line-height:1.4;margin:18px 0}#rfc-app button{border:0;border-radius:14px;padding:12px 16px;margin:4px;font:inherit;font-weight:800;cursor:pointer;background:#fdf2f8;color:#be185d}#rfc-app .rfc-main{background:linear-gradient(100deg,#be185d,#7c3aed);color:#fff}#rfc-app .rfc-meta{font-size:13px;font-weight:800;color:#be185d;text-transform:uppercase;letter-spacing:.4px}</style><div class="rfc-card"><h2>Rapid Fire Round</h2><p>Start the timer, answer in a word or two, then swap roles.</p><p class="rfc-meta"><span id="rfc-time">60</span> seconds · <span id="rfc-count">0</span> answered</p><p class="rfc-prompt" id="rfc-prompt">Press start when you are ready.</p><button class="rfc-main" type="button" id="rfc-start">Start round</button><button type="button" id="rfc-next">Next prompt</button><p>For fun and reflection only. Save explanations for after the round.</p></div><script>(function(){var prompts=["First kind memory?","Favorite snack tonight?","Dream trip city?","Best compliment received?","Morning drink order?","Last movie watched?","Weekend plan favorite?","One shared goal?","Funniest small moment?","Kindness you noticed?","Favorite family tradition?","Song stuck today?"];var i=0,count=0,time=60,timer=null;var prompt=document.getElementById("rfc-prompt"),timeEl=document.getElementById("rfc-time"),countEl=document.getElementById("rfc-count");function show(){prompt.textContent=prompts[i%prompts.length];}document.getElementById("rfc-start").addEventListener("click",function(){count=0;time=60;i=0;countEl.textContent=count;timeEl.textContent=time;show();clearInterval(timer);timer=setInterval(function(){time--;timeEl.textContent=Math.max(time,0);if(time<=0){clearInterval(timer);prompt.textContent="Round finished. Swap roles and play again.";}},1000);});document.getElementById("rfc-next").addEventListener("click",function(){if(time<=0)return;count++;i++;countEl.textContent=count;show();});})();</script></div>
+tool_position: top
 faqs:
   - question: "What are rapid fire questions for couples?"
     answer: >
@@ -22,7 +25,7 @@ faqs:
 description: "Try these rapid fire questions for couples: memory rounds, partner prompts, this-or-that picks and funny future questions. Fast, playful and free to play."
 menu_title: "Rapid Fire Questions for Couples"
 date: 2026-11-27
-updated: 2026-11-29
+updated: 2026-12-01
 draft: false
 focus_keyword: "rapid fire questions for couples"
 ---

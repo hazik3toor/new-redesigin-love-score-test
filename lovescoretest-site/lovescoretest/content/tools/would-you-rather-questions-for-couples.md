@@ -3,6 +3,9 @@ title: "Would You Rather Questions for Couples: Fun Picks"
 slug: would-you-rather-questions-for-couples
 category: couples-quiz
 calculator: none
+tool: >-
+  <div id="wyr-app"><style>#wyr-app{font-family:inherit;color:#241332;max-width:680px;margin:0 auto}#wyr-app .wyr-card{background:#fff;border:1px solid #f0dfe9;border-radius:24px;padding:22px;box-shadow:0 14px 34px -16px rgba(190,24,93,.35);text-align:center}#wyr-app h2{margin:0 0 8px;font-size:26px}#wyr-app p{color:#6b5b7a}#wyr-app .wyr-prompt{font-size:21px;font-weight:800;line-height:1.45;margin:18px 0}#wyr-app button{border:0;border-radius:14px;padding:12px 16px;margin:4px;font:inherit;font-weight:800;cursor:pointer;background:#fdf2f8;color:#be185d}#wyr-app .wyr-next{background:linear-gradient(100deg,#be185d,#7c3aed);color:#fff}#wyr-app .wyr-count{font-size:13px;font-weight:800;color:#be185d;text-transform:uppercase;letter-spacing:.4px}</style><div class="wyr-card"><h2>Would You Rather Picker</h2><p>Pick a mood, answer together, then ask why.</p><div><button type="button" data-cat="sweet">Sweet</button><button type="button" data-cat="funny">Funny</button><button type="button" data-cat="deep">Deep</button></div><p class="wyr-count" id="wyr-count">Sweet question 1</p><p class="wyr-prompt" id="wyr-prompt">Would you rather share sunrise tea or evening cocoa?</p><button class="wyr-next" type="button" id="wyr-next">Next question</button><p>For fun and reflection only. Skip any question that feels uncomfortable.</p></div><script>(function(){var data={sweet:["Would you rather share sunrise tea or evening cocoa?","Would you rather receive a kind note or a thoughtful compliment?","Would you rather take a gentle walk or enjoy a quiet picnic?","Would you rather save one favorite photo or write one kind letter?"],funny:["Would you rather sing a grocery list or dance while folding laundry?","Would you rather wear mismatched socks or carry a tiny umbrella indoors?","Would you rather trade accents for dinner or mime dessert?","Would you rather crown a teapot or name a houseplant?"],deep:["Would you rather protect freedom in your schedule or security in your savings?","Would you rather discuss money monthly or plan family visits yearly?","Would you rather seek support early or solve quietly first?","Would you rather name one growth goal or celebrate one strength?"]};var cat="sweet",i=0;var prompt=document.getElementById("wyr-prompt"),count=document.getElementById("wyr-count");function show(){prompt.textContent=data[cat][i%data[cat].length];count.textContent=cat+" question "+((i%data[cat].length)+1);}document.querySelectorAll("#wyr-app [data-cat]").forEach(function(b){b.addEventListener("click",function(){cat=b.getAttribute("data-cat");i=0;show();});});document.getElementById("wyr-next").addEventListener("click",function(){i++;show();});show();})();</script></div>
+tool_position: top
 faqs:
   - question: "How do you play would you rather as a couple?"
     answer: >
@@ -22,7 +25,7 @@ faqs:
 description: "Play would you rather questions for couples with sweet, funny, romantic and deep choices that spark playful conversation, curiosity and closer moments together."
 menu_title: "Would You Rather Questions for Couples"
 date: 2026-11-27
-updated: 2026-11-29
+updated: 2026-12-01
 draft: false
 focus_keyword: "would you rather questions for couples"
 ---
