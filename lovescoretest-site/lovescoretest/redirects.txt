@@ -41,3 +41,5 @@
 /contact.html  /contact  301
 /privacy-policy.html  /privacy-policy  301
 /terms.html  /terms  301
+/chinese-zodiac-compatibility-calculator  /family-and-cultural-values-compatibility-test  301
+/chinese-zodiac-compatibility-calculator/  /family-and-cultural-values-compatibility-test  301
