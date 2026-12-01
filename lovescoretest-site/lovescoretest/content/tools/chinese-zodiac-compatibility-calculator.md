@@ -192,7 +192,7 @@ For example, a **birth date** of **January 10, 1990** is still **Snake**, becaus
 
 The calculator includes **Lunar New Year** dates for supported years and shows the boundary used in your **result**. If you only need one sign, a separate single-sign lookup can handle that narrower task later.
 
-Supported **birth dates** run from **February 5, 1924** through **December 31, 2040** in this draft. Outside that range, the tool asks for another date instead of guessing an **animal** from an incomplete table for readers.
+Supported **birth dates** run from **February 5, 1924** through **December 31, 2040** in this calculator. Outside that range, the tool asks for another date instead of guessing an **animal** from an incomplete table for readers.
 
 ## **Animal Links: Harmonies, Harms and Clashes**
 
