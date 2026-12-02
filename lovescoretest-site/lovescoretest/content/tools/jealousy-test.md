@@ -125,7 +125,8 @@ menu_title: "Jealousy Test"
 date: 2026-12-01
 draft: false
 focus_keyword: jealousy test
----This **jealousy test** helps you notice **jealousy** patterns in **love**, including **worry**, **trust**, **communication**, **control**, **insecurity**, and **repair**. Answer honestly, read your score calmly, and use it for reflection, not labels or blame today together.
+---
+This **jealousy test** helps you notice **jealousy** patterns in **love**, including **worry**, **trust**, **communication**, **control**, **insecurity**, and **repair**. Answer honestly, read your score calmly, and use it for reflection, not labels or blame today together.
 
 ![jealousy test](/images/jealousy-test.webp "jealousy test")
 
