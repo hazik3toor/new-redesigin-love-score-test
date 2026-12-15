@@ -395,7 +395,7 @@ function layout({ title, description, path: p, body, noindex, schema = [], ogIma
 <style>${css}</style>
 ${ld}
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA}');(function(){var l=0;function g(){if(l)return;l=1;var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=${GA}';document.head.appendChild(s)}addEventListener('load',function(){setTimeout(g,2500)});['scroll','click','touchstart','keydown'].forEach(function(e){addEventListener(e,g,{once:true,passive:true})})})();</script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7929468701573804" crossorigin="anonymous"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1480253973912462" crossorigin="anonymous"></script>
 </head><body>
 ${banner}<a class="skip" href="#main">${t("skip")}</a>
 <header class="site"><div class="top">${logo()}
