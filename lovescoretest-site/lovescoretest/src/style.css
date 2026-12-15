@@ -60,7 +60,7 @@ button.go:hover,.btn:hover{filter:brightness(1.08)}
 .bars{display:grid;gap:10px;margin:0;padding:0;list-style:none}
 .bars li{display:grid;grid-template-columns:118px 1fr 44px;gap:10px;align-items:center;font-size:15px;font-weight:600}
 .bar{height:10px;border-radius:99px;background:var(--ring);overflow:hidden}
-.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#ec4899,#8b5cf6);width:0;transition:width .7s ease}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#ec4899,#8b5cf6);width:100%;transform:scaleX(0);transform-origin:left;transition:transform .7s ease}
 .bars b{text-align:right}
 .note{font-size:13px;color:var(--muted);margin:14px 0 0;text-align:center}
 .again{display:block;margin:14px auto 0;background:none;border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 18px;font:inherit;font-weight:600;cursor:pointer}
@@ -211,6 +211,6 @@ footer.site h2 a{color:#fff;text-decoration:none}footer.site h2 a:hover{text-dec
 .car-b:hover{background:#ec4899;color:#fff;border-color:#ec4899}
 .car-bar{position:relative;max-width:420px;height:5px;border-radius:5px;background:var(--line);margin:8px auto 0}
 .car-bar[hidden]{display:none}
-.car-fill{display:block;height:100%;width:30%;border-radius:5px;background:linear-gradient(90deg,#ec4899,#8b5cf6);transition:width .25s}
+.car-fill{display:block;height:100%;width:100%;transform:scaleX(.3);transform-origin:left;border-radius:5px;background:linear-gradient(90deg,#ec4899,#8b5cf6);transition:transform .25s}
 .car-n{position:absolute;right:-48px;top:-8px;font-size:13px;color:var(--muted);font-weight:700}
 @media(max-width:700px){.car-b{display:none}.car-n{display:none}}

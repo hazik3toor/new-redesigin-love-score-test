@@ -55,8 +55,8 @@
       var v = r[li.getAttribute("data-k")];
       li.querySelector("b").textContent = v + "%";
       var bar = li.querySelector("i");
-      bar.style.width = "0";
-      requestAnimationFrame(function () { requestAnimationFrame(function () { bar.style.width = v + "%"; }); });
+      bar.style.transform = "scaleX(0)";
+      requestAnimationFrame(function () { requestAnimationFrame(function () { bar.style.transform = "scaleX(" + (v / 100) + ")"; }); });
     });
     res.scrollIntoView({ behavior: "smooth", block: "nearest" });
   });
