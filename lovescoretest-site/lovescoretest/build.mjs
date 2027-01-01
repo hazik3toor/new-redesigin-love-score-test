@@ -600,3 +600,11 @@ write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /api/
 write("_redirects", read("redirects.txt"));
 write("_headers", `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n/images/*\n  Cache-Control: public, max-age=31536000, immutable\n/calc.*.js\n  Cache-Control: public, max-age=31536000, immutable\n/admin/*\n  X-Robots-Tag: noindex\n`);
 console.log("built", sitemap.length, "indexable URLs;", itemsAll.filter((x) => x.type === "page").length, "pages,", itemsAll.filter((x) => x.type === "post").length, "posts ->", dist);
+
+// Pinterest pin PNGs rendered from the SVG designs in static/pins (Pinterest rejects SVG uploads).
+for (const n of ["love-calculator-home","couple-compatibility-test","signs-its-real-love","whats-your-love-percentage","love-calculator-by-name-fun","relationship-tips-communication"]) {
+  try {
+    const r = await fetch("https://images.weserv.nl/?url=lovescoretest.com/pins/" + n + ".svg&output=png&w=1000");
+    if (r.ok) { fs.mkdirSync(path.join(dist, "pins"), { recursive: true }); fs.writeFileSync(path.join(dist, "pins", "img-" + n + ".png"), Buffer.from(await r.arrayBuffer())); console.log("pin png", n); }
+  } catch (e) { console.log("pin png failed", n, String(e)); }
+}
