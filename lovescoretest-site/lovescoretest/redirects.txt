@@ -69,6 +69,6 @@
 /love-tester  /  301
 /love-tester/  /  301
 
-/pins/love-test.png  /love-test  302!
-/pins/love-percentage-test.png  /love-percentage-test  302!
-/pins/love-calculator-by-name.png  /love-calculator-by-name  302!
+/pins/love-test.png  /love-test  302
+/pins/love-percentage-test.png  /love-percentage-test  302
+/pins/love-calculator-by-name.png  /love-calculator-by-name  302
