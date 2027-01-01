@@ -19,7 +19,7 @@ faqs:
     answer: "Do not panic over one number. Notice which answers were lowest, talk honestly if it is safe to do so, and watch actions over time rather than promises."
 ---
 
-<img src="/pins/love-test.svg" alt="Love Test - Is it love or just a crush?" width="1000" height="1500" style="max-width:320px;height:auto;display:block;margin:0 auto"> ## Is it love, or is it a crush?
+![Love Test - Is it love or just a crush?](/pins/love-test.svg) ## Is it love, or is it a crush?
 
 Strong feelings can be confusing. Attraction makes your heart race; love is quieter and shows up in ordinary moments: listening properly, keeping promises, respecting a no, and staying kind when you disagree. This love test asks about those everyday behaviours instead of butterflies, because behaviour is the part you can actually observe.
 
