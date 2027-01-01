@@ -52,12 +52,12 @@
 /flames-calculator  /flames-reflection-game  301
 /flames-calculator/  /flames-reflection-game  301
 
-/love-test  /  301
-/love-test/  /  301
-/love-percentage-test  /  301
-/love-percentage-test/  /  301
-/love-calculator-by-name  /  301
-/love-calculator-by-name/  /  301
+
+
+
+
+
+
 /love-compatibility-test  /couple-compatibility-test  301
 /love-compatibility-test/  /couple-compatibility-test  301
 /love-percentage-calculator  /  301
