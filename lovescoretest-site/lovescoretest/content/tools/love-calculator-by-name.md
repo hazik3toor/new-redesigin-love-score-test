@@ -10,12 +10,12 @@ tool: >-
   document.getElementById('ln-btn').onclick=function(){var a=document.getElementById('ln-a').value.trim(),b=document.getElementById('ln-b').value.trim(),o=document.getElementById('ln-out');if(!norm(a)||!norm(b)){o.textContent='Please enter both names.';return;}var p=score(a,b);var m=p>=85?'A sparkling fun score. Enjoy it, then let real kindness do the serious work.':p>=65?'A warm fun score. The names play well together on paper.':p>=50?'A balanced fun score with plenty of room for real-life chemistry to decide.':'A modest fun score - and a good reminder that names do not decide relationships, people do.';o.textContent=a+' + '+b+': '+p+'% - '+m;};})();
   </script>
 faqs:
-  - q: "Does a love calculator by name predict a real relationship?"
-    a: "No. It is a deterministic entertainment score based only on the letters in the two names. It cannot know your communication, trust, values or history."
-  - q: "Why does the same pair of names always get the same score?"
-    a: "The calculator uses a fixed formula on the names, sorted alphabetically, so Ayesha + Ahmed and Ahmed + Ayesha give the same result every time."
-  - q: "What should I use for a serious compatibility check?"
-    a: "Use a question-based tool such as our love test or couple compatibility test, which look at behaviour, communication and shared values."
+  - question: "Does a love calculator by name predict a real relationship?"
+    answer: "No. It is a deterministic entertainment score based only on the letters in the two names. It cannot know your communication, trust, values or history."
+  - question: "Why does the same pair of names always get the same score?"
+    answer: "The calculator uses a fixed formula on the names, sorted alphabetically, so Ayesha + Ahmed and Ahmed + Ayesha give the same result every time."
+  - question: "What should I use for a serious compatibility check?"
+    answer: "Use a question-based tool such as our love test or couple compatibility test, which look at behaviour, communication and shared values."
 ---
 
 ## A fun name score, honestly labelled
