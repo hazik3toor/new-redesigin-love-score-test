@@ -141,7 +141,7 @@ function md(body) {
       const w = dim ? dim[0] : gw, h = dim ? dim[1] : gh;
       const small = src.replace(/\.webp$/, "-640.webp");
       const hasSmall = w && src.startsWith("/") && small !== src && fs.existsSync(path.join(root, "static", small));
-      out.push(`<figure><img src="${src}"${hasSmall ? ` srcset="${small} 640w, ${src} ${w}w" sizes="(max-width:760px) 100vw, 728px"` : ""} alt="${esc(alt)}"${title ? ` title="${esc(title)}"` : ""}${w && h ? ` width="${w}" height="${h}"` : ""} loading="lazy" decoding="async"></figure>`);
+      out.push(`<figure><img src="${src}"${hasSmall ? ` srcset="${small} 640w, ${src} ${w}w" sizes="(max-width:760px) 100vw, 728px"` : ""} alt="${esc(alt)}"${title ? ` title="${esc(title)}"` : ""}${w && h ? ` width="${w}" height="${h}"` : ""}${src === "/images/love-calculator-compatibility-test.webp" ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"></figure>`);
     } else if (/^[-*]\s+/.test(line)) { flushP(); flushQ(); if (list.length && ordered) flushL(); ordered = false; list.push(line.replace(/^[-*]\s+/, "")); }
     else if (/^\d+\.\s+/.test(line)) { flushP(); flushQ(); if (list.length && !ordered) flushL(); ordered = true; list.push(line.replace(/^\d+\.\s+/, "")); }
     else if (/^>\s?/.test(line)) { flushP(); flushL(); quote.push(line.replace(/^>\s?/, "")); }
